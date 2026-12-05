@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# One-line excuse entry for make.fun — writes the excuse to /output/entry.txt
 """One-line make.fun entry: The Excuse You Blurt Out After Wiping Production.
 
 Writes exactly one sentence — the excuse a developer blurts out the instant
